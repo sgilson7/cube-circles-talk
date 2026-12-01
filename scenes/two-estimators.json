@@ -1,31 +1,31 @@
 {
  "id": "two-estimators",
- "title": "Two ways to guess who paid whom",
+ "title": "Two ways to reconstruct payments",
  "width": 960,
  "height": 540,
  "steps": [
   {
-   "t": "Two payers pay two receivers 10 coins in all. Payer 1 pays 5 and 1, payer 2 pays 0 and 4.",
+   "t": "Two payers send two receivers 10 coins in total. Payer 1 sends 5 and 1. Payer 2 sends 0 and 4.",
    "move_ms": 1600,
    "hold_ms": 3670
   },
   {
-   "t": "The observer sees only the totals: what each payer paid and what each receiver got. It has to guess the four cells.",
+   "t": "If you're the observer, you can see how much each payer spent and each receiver received. You have to work out the four individual payments.",
    "move_ms": 1600,
    "hold_ms": 4450
   },
   {
-   "t": "Maximum entropy spreads each payer's coins over the receivers in proportion to what each got: 3, 3, 2, 2. It places 6 of the 10 coins right, a score of 0.60.",
+   "t": "Maximum entropy distributes each payer's coins in proportion to the amounts the receivers got. That gives 3, 3, 2 and 2 coins. It places 6 of 10 coins correctly, for a score of 0.60.",
    "move_ms": 2000,
    "hold_ms": 5710
   },
   {
-   "t": "The sparse fill puts the largest payment the totals allow first, then the next. Here it finds 5, 4 and 1, the truth, and scores 1.00.",
+   "t": "The sparse fill starts with the largest payment the totals allow, then assigns the next one. Here it recovers 5, 4 and 1, which are the actual nonzero payments. It scores 1.00.",
    "move_ms": 3300,
    "hold_ms": 4990
   },
   {
-   "t": "In Cube Circles nearly every active link carries money, so the even spread is closer. With the week's links, maximum entropy places 88.4% right and the sparse fill 39.5%.",
+   "t": "In Cube Circles, nearly every active link carries money, so the even spread works better. Given this week's links, maximum entropy places 88.4% correctly and the sparse fill places 39.5% correctly.",
    "move_ms": 2800,
    "hold_ms": 6100
   }

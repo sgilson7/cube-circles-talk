@@ -1,26 +1,26 @@
 {
  "id": "delegation-week",
- "title": "One cube's week with delegation",
+ "title": "One week in a cube with delegation",
  "width": 960,
  "height": 540,
  "steps": [
   {
-   "t": "Under rigid rules, each of the 12 links carries a required purchase each way: 24 in all. 15 are violated, marked with a cross, and 9 are discharged.",
+   "t": "Under rigid rules, the 12 links carry a required purchase in each direction, for 24 purchases. 15 are violated, shown with a cross, and 9 are discharged.",
    "move_ms": 2400,
    "hold_ms": 5440
   },
   {
-   "t": "With delegation, when a buyer can't pay, the circle in its cube with the most cash pays the seller. Four payments are delegated. 16 purchases are discharged and 4 violated.",
+   "t": "With delegation, if a circle can't afford a purchase, the circle in its cube with the most cash pays the seller. Four payments are delegated, 16 purchases are discharged and 4 are violated.",
    "move_ms": 3000,
    "hold_ms": 6160
   },
   {
-   "t": "The observer's map is the 12 cube links. All 4 delegated payments run between circles with no link, so they are off the map.",
+   "t": "The observer knows the 12 cube links. All 4 delegated payments go between circles that aren't connected by one of those links.",
    "move_ms": 2000,
    "hold_ms": 4720
   },
   {
-   "t": "Over 24 seeds, delegation cuts violated purchases from 35.6% to 4.3%. The observer's share placed right falls from 85.5% to 65.1%.",
+   "t": "Across 24 seeds, delegation reduces violations from 35.6% to 4.3%. The share of money the observer places correctly falls from 85.5% to 65.1%.",
    "move_ms": 2000,
    "hold_ms": 4900
   }

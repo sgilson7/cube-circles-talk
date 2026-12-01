@@ -1,31 +1,31 @@
 {
  "id": "nesting",
- "title": "From one person to the world",
+ "title": "From one circle to the whole world",
  "width": 960,
  "height": 540,
  "steps": [
   {
-   "t": "A circle pools the cash of 8 people.",
+   "t": "Start with 8 people pooling their cash in a circle.",
    "move_ms": 1800,
    "hold_ms": 2080
   },
   {
-   "t": "Eight circles sit at the corners of a cube, numbered 0 to 7. Two circles are linked when their numbers differ in one binary digit: 12 links, 3 partners each.",
+   "t": "Put 8 circles at the corners of a cube, numbered 0 to 7. Two circles are linked if their numbers differ in one binary digit. That's 12 links, with 3 partners per circle.",
    "move_ms": 2600,
    "hold_ms": 5710
   },
   {
-   "t": "Eight cubes make a ring. In each cube one circle is this week's contact, and the contacts of neighbouring cubes are linked in a cycle.",
+   "t": "Connect 8 cubes in a ring. One circle in each cube serves as this week's contact, and the contacts of neighboring cubes form a cycle.",
    "move_ms": 2600,
    "hold_ms": 5020
   },
   {
-   "t": "Eight rings sit at the corners of a larger cube. Each ring's contact links to 3 other rings along the cube's 12 edges.",
+   "t": "Put 8 rings at the corners of a larger cube. Each ring's contact connects to 3 other rings along the cube's 12 edges.",
    "move_ms": 2600,
    "hold_ms": 4540
   },
   {
-   "t": "The world holds 64 cubes, 512 circles and 4,096 people. Each week it has 844 links: 768 cube links, 64 ring links and 12 top links.",
+   "t": "The world has 64 cubes, 512 circles and 4,096 people. There are 844 active links each week, made up of 768 cube links, 64 ring links and 12 links between rings.",
    "move_ms": 1800,
    "hold_ms": 4930
   }

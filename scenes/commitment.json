@@ -5,32 +5,32 @@
  "height": 540,
  "steps": [
   {
-   "t": "Singh writes a commitment as `C(debtor, creditor, antecedent, consequent)`. Once the antecedent holds, the debtor is answerable to the creditor for the consequent.",
+   "t": "Singh represents a commitment as `C(debtor, creditor, antecedent, consequent)`. When the antecedent holds, the debtor owes the creditor the consequent.",
    "move_ms": 1800,
    "hold_ms": 5890
   },
   {
-   "t": "A required purchase is a commitment. In week 1040 of a recorded run, circles 0 and 1 are linked, so circle 0 owes circle 1 a purchase of 13 units.",
+   "t": "In week 1040 of a recorded run, circles 0 and 1 are linked. Circle 0 owes circle 1 a purchase of 13 units.",
    "move_ms": 2600,
    "hold_ms": 5380
   },
   {
-   "t": "This one ends discharged: circle 0 paid and circle 1 delivered.",
+   "t": "Circle 0 pays and circle 1 delivers the goods. The commitment is discharged.",
    "move_ms": 1200,
    "hold_ms": 2890
   },
   {
-   "t": "A required purchase ends in one of three ways. In the published game's default world, 99.5% are discharged, 0.5% short and 0.0% violated.",
+   "t": "In the published game's default world, a required purchase has three possible outcomes. 99.5% are discharged, 0.5% fall short and 0.0% are violated.",
    "move_ms": 1600,
    "hold_ms": 5110
   },
   {
-   "t": "Singh's model has more operations. We added two as research rules: the seller may release the buyer, or the buyer's cube may take the purchase on by delegation.",
+   "t": "Singh's model has other operations. We added two research rules. The seller can release the buyer from a commitment, or another circle in the buyer's cube can take on the purchase through delegation.",
    "move_ms": 1400,
    "hold_ms": 5800
   },
   {
-   "t": "Cancel and assign are the other two. The game has neither, so its commitments are more rigid than people's.",
+   "t": "The other two operations are cancel and assign. The game doesn't implement either, so commitments in the game are more rigid than the commitments people can make.",
    "move_ms": 1200,
    "hold_ms": 4210
   }
