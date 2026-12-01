@@ -1,0 +1,90 @@
+/* The talk deck (tools/talk/build_deck.py writes the page). One 16:9 slide at a
+   time, sized to the window in CSS so the script needs no numbers (BUILDER-SPEC
+   D3). Text is sized in container units, so a projector at 1280x720 and a laptop
+   at 1920x1080 show the same slide. Colours and fonts come from manim/theme.css. */
+:root { --mark: #a8521b; --bar: #9fb0b3; --stage-w: min(100vw, calc((100vh - 52px) * 16 / 9)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --mark: #f0a46d; --bar: #4d6266; } }
+:root[data-theme="dark"] { --mark: #f0a46d; --bar: #4d6266; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font-family: var(--body); }
+body { overflow: hidden; }
+#deck { height: calc(100vh - 52px); display: grid; place-items: center; }
+.slide { display: none; }
+.slide.cur { display: block; width: var(--stage-w); aspect-ratio: 16 / 9; container-type: size; position: relative; }
+.frame { position: absolute; inset: 0; padding: 4.2cqh 4.5cqw 6cqh; display: flex; flex-direction: column; gap: 2.4cqh; }
+body.show-notes .slide.cur { width: min(100vw, calc((100vh - 52px) * 0.68 * 16 / 9)); }
+
+h1 { font: 700 6.2cqh/1.12 var(--body); margin: 0 0 2cqh; text-wrap: balance; }
+h2 { font: 700 5.2cqh/1.15 var(--body); margin: 0; text-wrap: balance; }
+h3 { font: 600 3.2cqh/1.2 var(--body); margin: 1.6cqh 0 0.4cqh; color: var(--accent); }
+.frame p, .frame li { font-size: 3.5cqh; line-height: 1.42; margin: 0 0 1.4cqh; max-width: 62ch; }
+.frame ul, .frame ol { margin: 0; padding-left: 1.2em; }
+.frame li { margin-bottom: 1.2cqh; }
+.frame ol li::marker { color: var(--accent); font-weight: 700; }
+.big { font: 600 5cqh/1.3 var(--body) !important; color: var(--fg); margin-bottom: 3cqh !important; max-width: 34ch !important; }
+.note { color: var(--muted); font-size: 2.6cqh !important; border-left: 3px solid var(--mark); padding-left: 1.2cqw; }
+.formula { font: 600 3.6cqh var(--mono) !important; color: var(--accent); }
+.body { flex: 1; min-height: 0; }
+
+.titlebox { margin: auto 0; max-width: 78%; }
+.titlebox .sub { font-size: 3.8cqh; color: var(--muted); margin-bottom: 3cqh; }
+.titlebox .byline { font: 600 2.8cqh var(--mono); color: var(--mark); }
+
+.split { flex: 1; min-height: 0; display: grid; grid-template-columns: 64fr 36fr; gap: 2.6cqw; align-items: start; }
+.split.wide-left { grid-template-columns: 66fr 34fr; align-items: center; }
+.side p { font-size: 3.1cqh; }
+.stage { min-width: 0; }
+.stage.fig { margin: 0; background: #fff; border-radius: 1.2cqh; padding: 1cqh; }
+.stage.fig img { width: 100%; display: block; }
+
+/* the Manim player inside a slide: keep the picture and controls, hide the long list */
+.stage .mp { gap: 1cqh; }
+.stage .mp-now { font-size: 2.5cqh; min-height: 2.6em; }
+.stage .mp-btn { font-size: 2.1cqh; padding: 0.6cqh 1.4cqh; }
+.stage .mp-count { font-size: 2cqh; }
+.stage .mp-list { display: none; }
+.slide.cur .stage .mp-stage { max-height: 62cqh; }
+
+/* bar charts drawn by build_deck.py */
+.chart { width: 100%; display: block; }
+.chart .bar { fill: var(--bar); }
+.chart .bar.hl { fill: var(--accent); }
+.chart text { font-family: var(--body); font-size: 26px; fill: var(--fg); }
+.chart .bvalue { font-weight: 700; fill: var(--muted); }
+.chart .bvalue.hl { fill: var(--accent); }
+.chart-fig { margin: 0; }
+.chart-cap { font-size: 2.2cqh !important; color: var(--muted); margin-top: 1.4cqh !important; }
+.as-table { font-size: 2.2cqh; color: var(--muted); }
+.as-table table { border-collapse: collapse; }
+.as-table th, .as-table td { text-align: left; padding: 0.2cqh 1cqw; font-weight: normal; }
+
+table.map { border-collapse: collapse; width: 100%; font-size: 2.45cqh; line-height: 1.3; }
+table.map th { text-align: left; color: var(--accent); border-bottom: 2px solid var(--line); padding: 0.8cqh 0.8cqw; }
+table.map td { border-bottom: 1px solid var(--line); padding: 0.9cqh 0.8cqw; vertical-align: top; }
+table.map td:first-child { font-weight: 600; }
+.refs li { font-size: 2.7cqh !important; margin-bottom: 0.8cqh !important; }
+
+.prov { position: absolute; right: 4.5cqw; bottom: 2cqh; font: 1.9cqh var(--mono); color: var(--muted); }
+.prov.p-after { color: var(--mark); }
+.prov.p-after::before { content: "◆ "; }
+.prov.p-abstract::before { content: "● "; }
+.prov.p-background::before { content: "○ "; }
+
+.notes { display: none; }
+body.show-notes .slide.cur .notes { display: block; position: fixed; left: 0; right: 0; bottom: 52px; height: calc((100vh - 52px) * 0.32);
+  overflow: auto; background: var(--panel); border-top: 2px solid var(--mark); padding: 12px 24px; font-size: 18px; line-height: 1.5; }
+.notes .nmeta { font: 13px var(--mono); color: var(--mark); margin: 0 0 6px; }
+.notes p { max-width: 110ch; margin: 0 0 8px; }
+
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 52px; display: flex; gap: 10px; align-items: center; justify-content: center;
+  background: var(--bg); border-top: 1px solid var(--line); padding: 0 12px; font-size: 14px; }
+.bar button, .bar select { white-space: nowrap; font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+.bar button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.bar #nav-pick { max-width: 30vw; }
+.bar .count { font-family: var(--mono); color: var(--muted); min-width: 4.5em; text-align: center; }
+.bar .keys { color: var(--muted); font-size: 12px; }
+@media (max-width: 1500px) { .bar .keys { display: none; } }
+.bar .theme { white-space: nowrap; }
+body.cut .slide:not([data-netsci]) { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

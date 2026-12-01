@@ -1,0 +1,33 @@
+{
+ "id": "placed-right",
+ "title": "Scoring a guess: placed right",
+ "width": 960,
+ "height": 540,
+ "steps": [
+  {
+   "t": "Three circles: 0 pays 5 coins to 1, and 1 pays 3 coins to 2. That is 8 coins in all.",
+   "move_ms": 1600,
+   "hold_ms": 3520
+  },
+  {
+   "t": "The observer sees each circle's totals, paid and got, and a list of links. The list holds only the link from 0 to 1.",
+   "move_ms": 1600,
+   "hold_ms": 4480
+  },
+  {
+   "t": "The observer places 5 coins on 0 to 1. The other 3 stay unplaced, because no link on its list can carry them.",
+   "move_ms": 2000,
+   "hold_ms": 4270
+  },
+  {
+   "t": "Placed right counts the coins put where they went: 5 of 8, or 62.5%.",
+   "move_ms": 2000,
+   "hold_ms": 3040
+  },
+  {
+   "t": "An older score counted unplaced coins as half right and said 81.25%. The talk reports the share placed right.",
+   "move_ms": 2000,
+   "hold_ms": 4270
+  }
+ ]
+}

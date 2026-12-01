@@ -1,0 +1,33 @@
+{
+ "id": "two-estimators",
+ "title": "Two ways to guess who paid whom",
+ "width": 960,
+ "height": 540,
+ "steps": [
+  {
+   "t": "Two payers pay two receivers 10 coins in all. Payer 1 pays 5 and 1, payer 2 pays 0 and 4.",
+   "move_ms": 1600,
+   "hold_ms": 3670
+  },
+  {
+   "t": "The observer sees only the totals: what each payer paid and what each receiver got. It has to guess the four cells.",
+   "move_ms": 1600,
+   "hold_ms": 4450
+  },
+  {
+   "t": "Maximum entropy spreads each payer's coins over the receivers in proportion to what each got: 3, 3, 2, 2. It places 6 of the 10 coins right, a score of 0.60.",
+   "move_ms": 2000,
+   "hold_ms": 5710
+  },
+  {
+   "t": "The sparse fill puts the largest payment the totals allow first, then the next. Here it finds 5, 4 and 1, the truth, and scores 1.00.",
+   "move_ms": 3300,
+   "hold_ms": 4990
+  },
+  {
+   "t": "In Cube Circles nearly every active link carries money, so the even spread is closer. With the week's links, maximum entropy places 88.4% right and the sparse fill 39.5%.",
+   "move_ms": 2800,
+   "hold_ms": 6100
+  }
+ ]
+}

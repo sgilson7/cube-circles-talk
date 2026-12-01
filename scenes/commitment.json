@@ -1,0 +1,38 @@
+{
+ "id": "commitment",
+ "title": "A required purchase is a commitment",
+ "width": 960,
+ "height": 540,
+ "steps": [
+  {
+   "t": "Singh writes a commitment as `C(debtor, creditor, antecedent, consequent)`. Once the antecedent holds, the debtor is answerable to the creditor for the consequent.",
+   "move_ms": 1800,
+   "hold_ms": 5890
+  },
+  {
+   "t": "A required purchase is a commitment. In week 1040 of a recorded run, circles 0 and 1 are linked, so circle 0 owes circle 1 a purchase of 13 units.",
+   "move_ms": 2600,
+   "hold_ms": 5380
+  },
+  {
+   "t": "This one ends discharged: circle 0 paid and circle 1 delivered.",
+   "move_ms": 1200,
+   "hold_ms": 2890
+  },
+  {
+   "t": "A required purchase ends in one of three ways. In the published game's default world, 99.5% are discharged, 0.5% short and 0.0% violated.",
+   "move_ms": 1600,
+   "hold_ms": 5110
+  },
+  {
+   "t": "Singh's model has more operations. We added two as research rules: the seller may release the buyer, or the buyer's cube may take the purchase on by delegation.",
+   "move_ms": 1400,
+   "hold_ms": 5800
+  },
+  {
+   "t": "Cancel and assign are the other two. The game has neither, so its commitments are more rigid than people's.",
+   "move_ms": 1200,
+   "hold_ms": 4210
+  }
+ ]
+}

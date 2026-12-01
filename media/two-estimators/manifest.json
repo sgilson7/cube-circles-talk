@@ -1,0 +1,121 @@
+{
+ "scene": "two-estimators",
+ "scene_sha256": "51ebc9fc5673680ee318021bcde130b37050313c92520fdb1a78255b62a6289e",
+ "theme_sha256": "51cd8e0628f919bfba0422ec59fefef7e3885ee0beb1724d8490021229c3e320",
+ "renderer_sha256": "d82a10d35b3ac6e6409f6fae26e098b735cdaf366cdeb641fa23abf62faf226c",
+ "fonts": {
+  "deck/fonts/PublicSans-wght.ttf": "d75a7dc1a27eb9e336d5b33f55489d2ecb5621bf694d5c43b2415bce2ca830a8",
+  "deck/fonts/JetBrainsMono-wght.ttf": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+ },
+ "manim": "0.22.1",
+ "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+ "width": 1920,
+ "height": 1080,
+ "fps": 50,
+ "clips": {
+  "light": [
+   {
+    "clip": "light/step-01.mp4",
+    "sha256": "3814f078e9ff14441f58d70220ca253edc26ad857e9fc7e56dca774a0db602d7",
+    "bytes": 50416,
+    "frames": 80,
+    "ms": 1600,
+    "png": "light/step-01.png",
+    "png_sha256": "ec733bbb062a40138b23ef31acc28cbf4f76fd8f0db39bf5fa9c410f4be34b6d",
+    "png_bytes": 44531
+   },
+   {
+    "clip": "light/step-02.mp4",
+    "sha256": "827d7ee80bcf90441948efc55c3c7d74d08d53a44e84b76f2ebd61ddd27da61c",
+    "bytes": 112417,
+    "frames": 80,
+    "ms": 1600,
+    "png": "light/step-02.png",
+    "png_sha256": "8cf2199b0b2b25f06623fdd52087af1ab3e5f785a346a48b6a150e97c27a1922",
+    "png_bytes": 64242
+   },
+   {
+    "clip": "light/step-03.mp4",
+    "sha256": "b1dd3a0274b8d379d233973fbc7e140fda1fa907a4d29959ed353bc235473743",
+    "bytes": 123893,
+    "frames": 100,
+    "ms": 2000,
+    "png": "light/step-03.png",
+    "png_sha256": "1124fc77a448fb3f8a39d658b9fee8f7f9e8006fb160d0d3f81f586297362bf5",
+    "png_bytes": 72922
+   },
+   {
+    "clip": "light/step-04.mp4",
+    "sha256": "7096ebb8ce03350460dfc64a4023fea6f07c3981facc2883ed32f79eec13fa80",
+    "bytes": 216560,
+    "frames": 165,
+    "ms": 3300,
+    "png": "light/step-04.png",
+    "png_sha256": "4c34f7f65a47b3aa410f469068b96b90c2750e0722f87565410dbd96e8639521",
+    "png_bytes": 84064
+   },
+   {
+    "clip": "light/step-05.mp4",
+    "sha256": "895da89fdbef72605a8ee94d75f9de8d9fd9f05728cd02d757cdd077b1f5270b",
+    "bytes": 160520,
+    "frames": 140,
+    "ms": 2800,
+    "png": "light/step-05.png",
+    "png_sha256": "b15efaa1eae1e369f959428f27ea16aa3918a25b4cef87be973d1e0f1be2ae14",
+    "png_bytes": 80195
+   }
+  ],
+  "dark": [
+   {
+    "clip": "dark/step-01.mp4",
+    "sha256": "e963dd6c54a9753b3f89a981d31efcc78ea15cf3fc955e4f423df15fe26f7bde",
+    "bytes": 50247,
+    "frames": 80,
+    "ms": 1600,
+    "png": "dark/step-01.png",
+    "png_sha256": "80e4f4be0864b7b32e8df765c5d03a70d2e7cdf43d4e4f60e9fb1988422d580b",
+    "png_bytes": 45138
+   },
+   {
+    "clip": "dark/step-02.mp4",
+    "sha256": "fdfe3353ee2a41db6afae5af5d3cb96cac7b7433a0147fdc30c45edee047cfb2",
+    "bytes": 106449,
+    "frames": 80,
+    "ms": 1600,
+    "png": "dark/step-02.png",
+    "png_sha256": "ed7d703ab95ed6a458fa6d99b883cc717ebce130a56762a619744fb9cbd82c39",
+    "png_bytes": 65469
+   },
+   {
+    "clip": "dark/step-03.mp4",
+    "sha256": "d190149ad1a0a6bad7f2b7816bb83b7ef92f9bbd4ad17e8895e9935c743c0010",
+    "bytes": 117409,
+    "frames": 100,
+    "ms": 2000,
+    "png": "dark/step-03.png",
+    "png_sha256": "75af70217cbd7f89971cc87d9cda22733656fba8364d79671980ec51f79c0193",
+    "png_bytes": 74116
+   },
+   {
+    "clip": "dark/step-04.mp4",
+    "sha256": "a2001b7ed6b38cacb4c31eb7c92b039cd735d9a969e0328675895e3fda80c34c",
+    "bytes": 207389,
+    "frames": 165,
+    "ms": 3300,
+    "png": "dark/step-04.png",
+    "png_sha256": "34a4347af8b5064883c4e307cea5e547772bc4e608fa5670a9bfa334d59d8e2f",
+    "png_bytes": 85395
+   },
+   {
+    "clip": "dark/step-05.mp4",
+    "sha256": "bfc5e575107a5285f4746ed6d6e99c744e96f8dbc3f19cdf9912f83dae2e1609",
+    "bytes": 155660,
+    "frames": 140,
+    "ms": 2800,
+    "png": "dark/step-05.png",
+    "png_sha256": "3e02822a558dfa881109a0a3f3c314c9de96812327f8ea5483f95f016d32760a",
+    "png_bytes": 82488
+   }
+  ]
+ }
+}

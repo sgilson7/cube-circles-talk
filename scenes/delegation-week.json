@@ -1,0 +1,28 @@
+{
+ "id": "delegation-week",
+ "title": "One cube's week with delegation",
+ "width": 960,
+ "height": 540,
+ "steps": [
+  {
+   "t": "Under rigid rules, each of the 12 links carries a required purchase each way: 24 in all. 15 are violated, marked with a cross, and 9 are discharged.",
+   "move_ms": 2400,
+   "hold_ms": 5440
+  },
+  {
+   "t": "With delegation, when a buyer can't pay, the circle in its cube with the most cash pays the seller. Four payments are delegated. 16 purchases are discharged and 4 violated.",
+   "move_ms": 3000,
+   "hold_ms": 6160
+  },
+  {
+   "t": "The observer's map is the 12 cube links. All 4 delegated payments run between circles with no link, so they are off the map.",
+   "move_ms": 2000,
+   "hold_ms": 4720
+  },
+  {
+   "t": "Over 24 seeds, delegation cuts violated purchases from 35.6% to 4.3%. The observer's share placed right falls from 85.5% to 65.1%.",
+   "move_ms": 2000,
+   "hold_ms": 4900
+  }
+ ]
+}

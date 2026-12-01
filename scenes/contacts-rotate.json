@@ -1,0 +1,33 @@
+{
+ "id": "contacts-rotate",
+ "title": "The contacts move each week",
+ "width": 960,
+ "height": 540,
+ "steps": [
+  {
+   "t": "One ring holds 8 cubes. Inside each cube, the 12 cube links stay the same every week.",
+   "move_ms": 1800,
+   "hold_ms": 3550
+  },
+  {
+   "t": "Week 0: corner 0 of every cube is the contact. The contacts link cube to cube around the ring, 8 ring links.",
+   "move_ms": 1800,
+   "hold_ms": 4240
+  },
+  {
+   "t": "Week 1: the contact moves to corner 1, and the ring links move with it. The cube links stay put.",
+   "move_ms": 1800,
+   "hold_ms": 3880
+  },
+  {
+   "t": "Week 2: the contacts move to corner 2. Over 8 weeks every corner takes a turn.",
+   "move_ms": 1800,
+   "hold_ms": 3340
+  },
+  {
+   "t": "A list of every link ever used draws all 8 weeks at once, so it overstates who is linked now. In the whole world, 39% of those links are idle in a given week.",
+   "move_ms": 1600,
+   "hold_ms": 5740
+  }
+ ]
+}
